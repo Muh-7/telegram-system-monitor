@@ -1,0 +1,28 @@
+
+# Telegram credentials
+.env
+.env.*
+!.env.example
+
+# Generated service reports
+service_reports/
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.old
+*.backup
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
